@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:26:10+00:00",
+  "updated": "2026-12-27T16:58:12+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -218,15 +218,14 @@
       "symbol": "GC=F",
       "name": "黃金期貨",
       "group": "黃金",
-      "price": 3646.7,
+      "price": 3651.5,
       "prevClose": 3618.6001,
-      "change": 28.0999,
-      "changePct": 0.777,
-      "monthPct": 3.136,
+      "change": 32.8999,
+      "changePct": 0.909,
+      "monthPct": 0.327,
       "currency": "USD",
       "marketTime": 1798137897,
       "history": [
-        3535.8,
         3639.6001,
         3665.8,
         3627.7,
@@ -246,22 +245,21 @@
         3635.8999,
         3607.3,
         3618.6001,
-        3646.7
+        3651.5
       ]
     },
     {
       "symbol": "SI=F",
       "name": "白銀期貨",
       "group": "黃金",
-      "price": 42.753,
+      "price": 42.81,
       "prevClose": 41.461,
-      "change": 1.292,
-      "changePct": 3.116,
-      "monthPct": 6.744,
+      "change": 1.349,
+      "changePct": 3.254,
+      "monthPct": -0.827,
       "currency": "USD",
       "marketTime": 1798137899,
       "history": [
-        40.052,
         43.167,
         42.918,
         42.798,
@@ -281,7 +279,7 @@
         41.925,
         40.977,
         41.461,
-        42.424
+        42.81
       ]
     },
     {
@@ -609,7 +607,7 @@
       "changePct": -0.214,
       "monthPct": 0.188,
       "currency": "TWD",
-      "marketTime": 1798259478,
+      "marketTime": 1798387973,
       "history": [
         32.921,
         33.189,
@@ -682,7 +680,7 @@
       "changePct": 0.356,
       "monthPct": 1.163,
       "currency": "TWD",
-      "marketTime": 1798261246,
+      "marketTime": 1798389645,
       "history": [
         0.0245,
         0.0247,
