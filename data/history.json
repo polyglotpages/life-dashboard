@@ -65,7 +65,8 @@
     "電子書 / 懶人包寫作",
     "代客整理 / 收納服務",
     "LINE 貼圖 / 表情貼創作",
-    "網站 / Landing Page 接案"
+    "網站 / Landing Page 接案",
+    "咖啡豆 / 茶葉小量選品"
   ],
   "ideas": [
     "了解市值型 ETF 定期定額",
@@ -133,7 +134,8 @@
     "學習一項高價值技能 30 天",
     "清出 5 件可以賣掉的閒置物",
     "設定「發薪日自動轉存」",
-    "記帳 3 天實驗"
+    "記帳 3 天實驗",
+    "了解市值型 ETF 定期定額"
   ],
   "learnings": [
     "Excel／Google 試算表：XLOOKUP",
@@ -199,7 +201,8 @@
     "兩分鐘法則：拖延的解方",
     "affect 與 effect 怎麼分",
     "費米估算：把大問題拆小",
-    "72 法則：錢多久翻倍"
+    "72 法則：錢多久翻倍",
+    "為什麼冰山只露出一小角"
   ],
   "business": [
     "機會成本（Opportunity Cost）",
@@ -358,7 +361,10 @@
     "現金流比獲利更要命",
     "機會成本（Opportunity Cost）",
     "單位經濟（Unit Economics）",
-    "定錨效應用在定價（Price Anchoring）"
+    "定錨效應用在定價（Price Anchoring）",
+    "護城河（Economic Moat）",
+    "80/20 法則（帕雷托法則）",
+    "現金流比獲利更要命"
   ],
   "psychology": [
     "沉沒成本謬誤（Sunk Cost Fallacy）",
@@ -517,6 +523,9 @@
     "峰終定律（Peak-End Rule）",
     "互惠原則（Reciprocity）",
     "損失規避（Loss Aversion）",
-    "確認偏誤（Confirmation Bias）"
+    "確認偏誤（Confirmation Bias）",
+    "習慣迴路：提示→行為→獎勵",
+    "社會認同（Social Proof）",
+    "峰終定律（Peak-End Rule）"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:25:22+00:00",
+  "updated": "2026-12-27T01:26:10+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -646,7 +646,7 @@
       "changePct": -1.551,
       "monthPct": -2.513,
       "currency": "TWD",
-      "marketTime": 1798237090,
+      "marketTime": 1798236944,
       "history": [
         0.2067,
         0.2085,
@@ -682,7 +682,7 @@
       "changePct": 0.356,
       "monthPct": 1.163,
       "currency": "TWD",
-      "marketTime": 1798261091,
+      "marketTime": 1798261246,
       "history": [
         0.0245,
         0.0247,
