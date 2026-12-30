@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30T17:40:47+00:00",
+  "updated": "2026-12-30T20:10:22+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "group": "指數",
-      "price": 7342.31,
+      "price": 7306.76,
       "prevClose": 7393.3999,
-      "change": -51.0899,
-      "changePct": -0.691,
-      "monthPct": -0.033,
+      "change": -86.6399,
+      "changePct": -1.172,
+      "monthPct": -0.517,
       "currency": "USD",
-      "marketTime": 1798652438,
+      "marketTime": 1798661420,
       "history": [
         7344.73,
         7404.2002,
@@ -34,20 +34,20 @@
         7430.9302,
         7418.9702,
         7393.3999,
-        7342.3101
+        7306.7598
       ]
     },
     {
       "symbol": "^IXIC",
       "name": "那斯達克",
       "group": "指數",
-      "price": 24751.848,
+      "price": 24606.377,
       "prevClose": 24936.3301,
-      "change": -184.4821,
-      "changePct": -0.74,
-      "monthPct": 1.114,
+      "change": -329.9531,
+      "changePct": -1.323,
+      "monthPct": 0.519,
       "currency": "USD",
-      "marketTime": 1798652443,
+      "marketTime": 1798661408,
       "history": [
         24479.2109,
         24800.0508,
@@ -70,20 +70,20 @@
         25187.1504,
         25090.6309,
         24936.3301,
-        24751.8477
+        24606.377
       ]
     },
     {
       "symbol": "^DJI",
       "name": "道瓊工業",
       "group": "指數",
-      "price": 50072.24,
+      "price": 49874.08,
       "prevClose": 50455.9414,
-      "change": -383.7014,
-      "changePct": -0.76,
-      "monthPct": -1.479,
+      "change": -581.8614,
+      "changePct": -1.153,
+      "monthPct": -1.869,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661420,
       "history": [
         50823.7305,
         50935.3281,
@@ -106,20 +106,20 @@
         50539.1484,
         50481.9219,
         50455.9414,
-        50072.2383
+        49874.0781
       ]
     },
     {
       "symbol": "^SOX",
       "name": "費城半導體",
       "group": "指數",
-      "price": 9521.95,
+      "price": 9437.722,
       "prevClose": 9634.7998,
-      "change": -112.8498,
-      "changePct": -1.171,
-      "monthPct": 0.882,
+      "change": -197.0778,
+      "changePct": -2.045,
+      "monthPct": -0.01,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661417,
       "history": [
         9438.71,
         9883.1904,
@@ -142,7 +142,7 @@
         9743.25,
         9825.0703,
         9634.7998,
-        9521.9502
+        9437.7217
       ]
     },
     {
@@ -184,13 +184,13 @@
       "symbol": "^VIX",
       "name": "VIX 恐慌指數",
       "group": "指數",
-      "price": 16.31,
+      "price": 17.14,
       "prevClose": 15.55,
-      "change": 0.76,
-      "changePct": 4.887,
-      "monthPct": -25.729,
+      "change": 1.59,
+      "changePct": 10.225,
+      "monthPct": -21.949,
       "currency": "USD",
-      "marketTime": 1798651531,
+      "marketTime": 1798660516,
       "history": [
         21.96,
         19.26,
@@ -213,20 +213,20 @@
         14.82,
         15.43,
         15.55,
-        16.31
+        17.14
       ]
     },
     {
       "symbol": "GC=F",
       "name": "黃金期貨",
       "group": "黃金",
-      "price": 3529.5,
+      "price": 3539.8,
       "prevClose": 3564.2,
-      "change": -34.7,
-      "changePct": -0.974,
-      "monthPct": -3.718,
+      "change": -24.4,
+      "changePct": -0.685,
+      "monthPct": -3.437,
       "currency": "USD",
-      "marketTime": 1798650298,
+      "marketTime": 1798657497,
       "history": [
         3665.8,
         3627.7,
@@ -249,20 +249,20 @@
         3646.7,
         3603.1001,
         3564.2,
-        3529.5
+        3539.8
       ]
     },
     {
       "symbol": "SI=F",
       "name": "白銀期貨",
       "group": "黃金",
-      "price": 40.56,
+      "price": 40.78,
       "prevClose": 41.133,
-      "change": -0.573,
-      "changePct": -1.393,
-      "monthPct": -5.494,
+      "change": -0.353,
+      "changePct": -0.858,
+      "monthPct": -4.982,
       "currency": "USD",
-      "marketTime": 1798650298,
+      "marketTime": 1798657495,
       "history": [
         42.918,
         42.798,
@@ -285,20 +285,20 @@
         42.424,
         41.553,
         41.133,
-        40.56
+        40.78
       ]
     },
     {
       "symbol": "GLD",
       "name": "SPDR 黃金 ETF",
       "group": "黃金",
-      "price": 321.84,
+      "price": 322.03,
       "prevClose": 324.24,
-      "change": -2.4,
-      "changePct": -0.74,
-      "monthPct": -3.104,
+      "change": -2.21,
+      "changePct": -0.682,
+      "monthPct": -3.047,
       "currency": "USD",
-      "marketTime": 1798652441,
+      "marketTime": 1798661418,
       "history": [
         332.15,
         330.62,
@@ -321,20 +321,20 @@
         332.44,
         329.02,
         324.24,
-        321.84
+        322.03
       ]
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "group": "美股",
-      "price": 339.93,
+      "price": 338.75,
       "prevClose": 343.4,
-      "change": -3.47,
-      "changePct": -1.01,
-      "monthPct": -3.975,
+      "change": -4.65,
+      "changePct": -1.354,
+      "monthPct": -4.308,
       "currency": "USD",
-      "marketTime": 1798652444,
+      "marketTime": 1798661420,
       "history": [
         354.0,
         351.19,
@@ -357,20 +357,20 @@
         345.67,
         343.76,
         343.4,
-        339.93
+        338.75
       ]
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "group": "美股",
-      "price": 462.555,
+      "price": 459.178,
       "prevClose": 461.84,
-      "change": 0.715,
-      "changePct": 0.155,
-      "monthPct": -5.058,
+      "change": -2.662,
+      "changePct": -0.576,
+      "monthPct": -5.752,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661420,
       "history": [
         487.2,
         475.46,
@@ -393,20 +393,20 @@
         466.63,
         463.73,
         461.84,
-        462.555
+        459.1781
       ]
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "group": "美股",
-      "price": 136.99,
+      "price": 135.788,
       "prevClose": 140.11,
-      "change": -3.12,
-      "changePct": -2.227,
-      "monthPct": -10.2,
+      "change": -4.322,
+      "changePct": -3.085,
+      "monthPct": -10.988,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661420,
       "history": [
         152.55,
         156.67,
@@ -429,20 +429,20 @@
         141.83,
         141.85,
         140.11,
-        136.99
+        135.7885
       ]
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "group": "美股",
-      "price": 282.005,
+      "price": 280.815,
       "prevClose": 285.55,
-      "change": -3.545,
-      "changePct": -1.241,
-      "monthPct": -4.457,
+      "change": -4.735,
+      "changePct": -1.658,
+      "monthPct": -4.86,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661420,
       "history": [
         295.16,
         299.98,
@@ -465,20 +465,20 @@
         292.91,
         290.16,
         285.55,
-        282.005
+        280.815
       ]
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "group": "美股",
-      "price": 273.086,
+      "price": 270.67,
       "prevClose": 273.99,
-      "change": -0.904,
-      "changePct": -0.33,
-      "monthPct": 5.545,
+      "change": -3.32,
+      "changePct": -1.212,
+      "monthPct": 4.611,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661421,
       "history": [
         258.74,
         262.48,
@@ -501,20 +501,20 @@
         274.21,
         274.04,
         273.99,
-        273.0863
+        270.67
       ]
     },
     {
       "symbol": "META",
       "name": "Meta",
       "group": "美股",
-      "price": 705.787,
+      "price": 700.345,
       "prevClose": 722.07,
-      "change": -16.283,
-      "changePct": -2.255,
-      "monthPct": 11.416,
+      "change": -21.725,
+      "changePct": -3.009,
+      "monthPct": 10.557,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661419,
       "history": [
         633.47,
         647.97,
@@ -537,20 +537,20 @@
         736.89,
         729.11,
         722.07,
-        705.7867
+        700.345
       ]
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "group": "美股",
-      "price": 384.07,
+      "price": 383.96,
       "prevClose": 384.24,
-      "change": -0.17,
-      "changePct": -0.044,
-      "monthPct": -7.169,
+      "change": -0.28,
+      "changePct": -0.073,
+      "monthPct": -7.196,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661420,
       "history": [
         413.73,
         424.46,
@@ -573,20 +573,20 @@
         393.52,
         385.83,
         384.24,
-        384.07
+        383.96
       ]
     },
     {
       "symbol": "TSM",
       "name": "台積電 ADR",
       "group": "美股",
-      "price": 341.95,
+      "price": 340.43,
       "prevClose": 342.59,
-      "change": -0.64,
-      "changePct": -0.187,
-      "monthPct": -6.41,
+      "change": -2.16,
+      "changePct": -0.63,
+      "monthPct": -6.826,
       "currency": "USD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661421,
       "history": [
         365.37,
         378.32,
@@ -609,20 +609,20 @@
         348.11,
         348.03,
         342.59,
-        341.95
+        340.43
       ]
     },
     {
       "symbol": "TWD=X",
       "name": "美元/台幣",
       "group": "匯率",
-      "price": 33.047,
+      "price": 33.046,
       "prevClose": 33.0607,
-      "change": -0.0137,
-      "changePct": -0.041,
-      "monthPct": 0.182,
+      "change": -0.0147,
+      "changePct": -0.044,
+      "monthPct": 0.179,
       "currency": "TWD",
-      "marketTime": 1798652445,
+      "marketTime": 1798661410,
       "history": [
         32.9871,
         32.8729,
@@ -645,20 +645,20 @@
         33.0537,
         32.985,
         33.0607,
-        33.047
+        33.046
       ]
     },
     {
       "symbol": "JPYTWD=X",
       "name": "日圓/台幣",
       "group": "匯率",
-      "price": 0.2013,
+      "price": 0.2014,
       "prevClose": 0.2033,
-      "change": -0.002,
-      "changePct": -0.999,
-      "monthPct": -2.628,
+      "change": -0.0019,
+      "changePct": -0.95,
+      "monthPct": -2.58,
       "currency": "TWD",
-      "marketTime": 1798652444,
+      "marketTime": 1798661142,
       "history": [
         0.2067,
         0.2059,
@@ -681,7 +681,7 @@
         0.2043,
         0.2038,
         0.2033,
-        0.2013
+        0.2014
       ]
     },
     {
@@ -694,7 +694,7 @@
       "changePct": 0.38,
       "monthPct": 0.259,
       "currency": "TWD",
-      "marketTime": 1798652444,
+      "marketTime": 1798661142,
       "history": [
         0.0247,
         0.0248,
