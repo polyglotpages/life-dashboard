@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:59:47+00:00",
+  "updated": "2027-01-01T18:13:07+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -190,11 +190,10 @@
       "prevClose": 16.82,
       "change": 0.87,
       "changePct": 5.172,
-      "monthPct": -19.444,
+      "monthPct": -8.152,
       "currency": "USD",
       "marketTime": 1798751701,
       "history": [
-        21.96,
         19.26,
         18.38,
         18.46,
