@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:35:46+00:00",
+  "updated": "2027-01-01T02:41:02+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -150,9 +150,9 @@
       "name": "台灣加權",
       "group": "指數",
       "price": 38835.27,
-      "prevClose": 38774.4414,
-      "change": 60.8286,
-      "changePct": 0.157,
+      "prevClose": 39075.9102,
+      "change": -240.6402,
+      "changePct": -0.616,
       "monthPct": -5.555,
       "currency": "TWD",
       "marketTime": 1798695195,
@@ -178,7 +178,8 @@
         38040.0195,
         37870.3398,
         38774.4414,
-        39075.9102
+        39075.9102,
+        38835.2695
       ]
     },
     {
@@ -297,9 +298,9 @@
       "name": "SPDR 黃金 ETF",
       "group": "黃金",
       "price": 326.88,
-      "prevClose": 324.24,
-      "change": 2.64,
-      "changePct": 0.814,
+      "prevClose": 322.23,
+      "change": 4.65,
+      "changePct": 1.443,
       "monthPct": -1.131,
       "currency": "USD",
       "marketTime": 1798750800,
@@ -324,7 +325,8 @@
         332.44,
         329.02,
         324.24,
-        322.23
+        322.23,
+        326.88
       ]
     },
     {
@@ -332,9 +334,9 @@
       "name": "Apple",
       "group": "美股",
       "price": 337.33,
-      "prevClose": 343.4,
-      "change": -6.07,
-      "changePct": -1.768,
+      "prevClose": 339.98,
+      "change": -2.65,
+      "changePct": -0.779,
       "monthPct": -3.947,
       "currency": "USD",
       "marketTime": 1798750801,
@@ -359,7 +361,8 @@
         345.67,
         343.76,
         343.4,
-        339.98
+        339.98,
+        337.33
       ]
     },
     {
@@ -367,9 +370,9 @@
       "name": "Microsoft",
       "group": "美股",
       "price": 457.31,
-      "prevClose": 461.84,
-      "change": -4.53,
-      "changePct": -0.981,
+      "prevClose": 462.17,
+      "change": -4.86,
+      "changePct": -1.052,
       "monthPct": -3.817,
       "currency": "USD",
       "marketTime": 1798750801,
@@ -394,7 +397,8 @@
         466.63,
         463.73,
         461.84,
-        462.17
+        462.17,
+        457.31
       ]
     },
     {
@@ -402,9 +406,9 @@
       "name": "NVIDIA",
       "group": "美股",
       "price": 134.85,
-      "prevClose": 140.11,
-      "change": -5.26,
-      "changePct": -3.754,
+      "prevClose": 136.67,
+      "change": -1.82,
+      "changePct": -1.332,
       "monthPct": -13.927,
       "currency": "USD",
       "marketTime": 1798750800,
@@ -429,7 +433,8 @@
         141.83,
         141.85,
         140.11,
-        136.67
+        136.67,
+        134.85
       ]
     },
     {
@@ -437,9 +442,9 @@
       "name": "Alphabet",
       "group": "美股",
       "price": 281.25,
-      "prevClose": 285.55,
-      "change": -4.3,
-      "changePct": -1.506,
+      "prevClose": 282.05,
+      "change": -0.8,
+      "changePct": -0.284,
       "monthPct": -6.244,
       "currency": "USD",
       "marketTime": 1798750800,
@@ -464,7 +469,8 @@
         292.91,
         290.16,
         285.55,
-        282.05
+        282.05,
+        281.25
       ]
     },
     {
@@ -472,9 +478,9 @@
       "name": "Amazon",
       "group": "美股",
       "price": 270.02,
-      "prevClose": 273.99,
-      "change": -3.97,
-      "changePct": -1.449,
+      "prevClose": 271.84,
+      "change": -1.82,
+      "changePct": -0.67,
       "monthPct": 2.873,
       "currency": "USD",
       "marketTime": 1798750801,
@@ -499,7 +505,8 @@
         274.21,
         274.04,
         273.99,
-        271.84
+        271.84,
+        270.02
       ]
     },
     {
@@ -507,9 +514,9 @@
       "name": "Meta",
       "group": "美股",
       "price": 703.13,
-      "prevClose": 722.07,
-      "change": -18.94,
-      "changePct": -2.623,
+      "prevClose": 705.19,
+      "change": -2.06,
+      "changePct": -0.292,
       "monthPct": 8.513,
       "currency": "USD",
       "marketTime": 1798750801,
@@ -534,7 +541,8 @@
         736.89,
         729.11,
         722.07,
-        705.19
+        705.19,
+        703.13
       ]
     },
     {
@@ -542,9 +550,9 @@
       "name": "Tesla",
       "group": "美股",
       "price": 389.99,
-      "prevClose": 384.24,
-      "change": 5.75,
-      "changePct": 1.496,
+      "prevClose": 387.54,
+      "change": 2.45,
+      "changePct": 0.632,
       "monthPct": -8.121,
       "currency": "USD",
       "marketTime": 1798750801,
@@ -569,7 +577,8 @@
         393.52,
         385.83,
         384.24,
-        387.54
+        387.54,
+        389.99
       ]
     },
     {
@@ -577,9 +586,9 @@
       "name": "台積電 ADR",
       "group": "美股",
       "price": 339.09,
-      "prevClose": 342.59,
-      "change": -3.5,
-      "changePct": -1.022,
+      "prevClose": 341.38,
+      "change": -2.29,
+      "changePct": -0.671,
       "monthPct": -10.37,
       "currency": "USD",
       "marketTime": 1798750802,
@@ -604,7 +613,8 @@
         348.11,
         348.03,
         342.59,
-        341.38
+        341.38,
+        339.09
       ]
     },
     {
